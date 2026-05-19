@@ -308,10 +308,47 @@ This project is licensed under the **MIT License** — see the [LICENSE](LICENSE
 
 ---
 
-## 👤 Author
+## 👥 Collaborators
 
-**Swarup** — KIT Project  
-GitHub: [@swarup-09](https://github.com/swarup-09)
+<table>
+  <tr>
+    <td align="center">
+      <a href="https://github.com/swarup-09">
+        <img src="https://github.com/swarup-09.png" width="80" style="border-radius:50%"/><br/>
+        <b>Swarup</b><br/>
+        <sub>@swarup-09</sub>
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://github.com/KavitaKharade-08">
+        <img src="https://github.com/KavitaKharade-08.png" width="80" style="border-radius:50%"/><br/>
+        <b>Kavita Kharade</b><br/>
+        <sub>@KavitaKharade-08</sub>
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://github.com/Prashantpowar45">
+        <img src="https://github.com/Prashantpowar45.png" width="80" style="border-radius:50%"/><br/>
+        <b>Prashant Powar</b><br/>
+        <sub>@Prashantpowar45</sub>
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://github.com/prathmeshatgit">
+        <img src="https://github.com/prathmeshatgit.png" width="80" style="border-radius:50%"/><br/>
+        <b>Prathmesh</b><br/>
+        <sub>@prathmeshatgit</sub>
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://github.com/satyammali86">
+        <img src="https://github.com/satyammali86.png" width="80" style="border-radius:50%"/><br/>
+        <b>Satyam Mali</b><br/>
+        <sub>@satyammali86</sub>
+      </a>
+    </td>
+  </tr>
+</table>
 
 ---
 
