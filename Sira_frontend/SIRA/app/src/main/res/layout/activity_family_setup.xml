@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="#131313">
+
+    <!-- Title -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Family Protection Setup"
+        android:textSize="22sp"
+        android:textColor="#ADC7FF"
+        android:textStyle="bold"
+        android:layout_marginBottom="20dp"/>
+
+    <!-- ✅ Registered Info Layout -->
+    <LinearLayout
+        android:id="@+id/layout_registered"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:visibility="gone"
+        android:padding="16dp"
+        android:background="#1E1E1E"
+        android:layout_marginBottom="16dp">
+
+        <TextView
+            android:id="@+id/txt_registered_number"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Number: 9876543210"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="✔ Verified"
+            android:textColor="#4CAF50"
+            android:textSize="14sp"
+            android:layout_marginTop="4dp"/>
+
+        <Button
+            android:id="@+id/btn_delete"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Remove"
+            android:backgroundTint="#FF5252"
+            android:textColor="#FFF"
+            android:layout_marginTop="10dp"/>
+    </LinearLayout>
+
+    <!-- Enter Number -->
+    <EditText
+        android:id="@+id/et_number"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Enter Emergency Number"
+        android:textColor="#232121"
+        android:textColorHint="#888"
+        android:inputType="phone"
+        android:padding="12dp"
+        android:background="@android:drawable/edit_text"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- Send OTP Button -->
+    <Button
+        android:id="@+id/btn_send_otp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Send OTP"
+        android:backgroundTint="#ADC7FF"
+        android:textColor="#000"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- Enter OTP -->
+    <EditText
+        android:id="@+id/et_otp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Enter OTP"
+        android:textColor="#2A2626"
+        android:textColorHint="#888"
+        android:inputType="number"
+        android:padding="12dp"
+        android:background="@android:drawable/edit_text"
+        android:visibility="gone"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- Verify Button -->
+    <Button
+        android:id="@+id/btn_verify"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Verify"
+        android:backgroundTint="#4CAF50"
+        android:textColor="#FFFFFF"
+        android:visibility="gone"/>
+
+
+
+</LinearLayout>

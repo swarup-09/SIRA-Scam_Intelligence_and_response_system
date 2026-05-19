@@ -1,0 +1,78 @@
+# ============================================================
+# S.I.R.A – Root .gitignore
+# Covers: Android (Kotlin/Java) + FastAPI (Python) backend
+# ============================================================
+
+# ─── Secrets & Environment ───────────────────────────────────
+.env
+.env.*
+*.env
+secrets.properties
+
+# ─── Python / FastAPI Backend ────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+.env/
+
+# Distribution / packaging
+*.whl
+*.tar.gz
+
+# Logs & DB
+*.log
+*.sqlite3
+*.db
+
+# Temporary test/copy files
+*copy*.txt
+*.zip
+
+# ─── Android / Gradle ────────────────────────────────────────
+*.iml
+.gradle/
+local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/captures
+.externalNativeBuild
+.cxx
+desktop.ini
+
+# Android build outputs
+Sira_frontend/SIRA/build/
+Sira_frontend/SIRA/app/build/
+Sira_frontend/SIRA/.gradle/
+
+# Keystore / signing (NEVER commit these)
+*.jks
+*.keystore
+keystore.properties
+
+# ─── IDEs ────────────────────────────────────────────────────
+.idea/
+*.swp
+*.swo
+.vscode/

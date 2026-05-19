@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/navigation_sira">
+
+    <fragment
+    android:id="@+id/navigation_sira"
+    android:name="com.example.sira.SiraFragment"
+    android:label="SIRA HUD"
+    tools:layout="@layout/fragment_sira" />
+
+    <fragment
+        android:id="@+id/navigation_inbox"
+        android:name="com.example.sira.InboxFragment"
+        android:label="Inbox"
+        tools:layout="@layout/fragment_inbox" />
+
+    <fragment
+        android:id="@+id/navigation_reports"
+        android:name="com.example.sira.ReportsFragment"
+        android:label="Forensic Reports"
+        tools:layout="@layout/fragment_reports" />
+
+    <activity
+        android:id="@+id/emergency"
+        android:name="com.example.sira.FamilySetupActivity"
+        android:label="Emergency"
+        tools:layout="@layout/activity_family_setup" />
+
+
+
+
+</navigation>

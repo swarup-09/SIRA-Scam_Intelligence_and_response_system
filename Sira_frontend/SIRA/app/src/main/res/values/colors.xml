@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="sira_bg_dark">#0D0F14</color>
+    <color name="sira_blue_accent">#7DA5FF</color>
+    <color name="sira_text_main">#FFFFFF</color>
+    <color name="sira_text_sub">#A0A0A0</color>
+    <color name="sira_card_bg">#1A1A1B</color>
+    <color name="sira_button_blue">#7DA5FF</color>
+    <color name="sira_button_dark">#212121</color>
+    <color name="sira_indicator_inactive">#333333</color>
+    <color name="sira_void">#131313</color>
+    <color name="sira_surface_low">#1A1A1B</color>
+    <color name="sira_surface_high">#212122</color>
+    <color name="sira_primary_glow">#ADC7FF</color>
+    <color name="sira_text_meta">#C6C4DF</color>
+    <color name="sira_alert_red">#FF8A8A</color>
+</resources>

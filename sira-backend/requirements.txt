@@ -1,0 +1,49 @@
+# ============================================================
+# S.I.R.A - Direct Dependencies
+# Versions verified from pip freeze (2026-05-17)
+# ============================================================
+
+# --- Web Framework ---
+fastapi==0.136.1
+uvicorn==0.46.0
+starlette==1.0.0          # FastAPI dependency
+python-multipart==0.0.27   # FastAPI form/file support
+
+# --- Data Validation ---
+pydantic==2.11.10
+pydantic-settings==2.10.1
+
+# --- Environment ---
+python-dotenv==1.2.2
+
+# --- Google Gemini (used for detection + report generation) ---
+google-genai==1.75.0
+
+# --- ML / Anomaly Detection ---
+numpy==2.4.4
+scikit-learn==1.8.0
+scipy==1.17.1              # scikit-learn dependency
+
+# --- NLP / Entity Extraction ---
+spacy==3.8.14
+en_core_web_sm @ https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl#sha256=1932429db727d4bff3deed6b34cfc05df17794f4a52eeb26cf8928f7c1a0fb85
+
+# --- Language Detection ---
+langdetect==1.0.9
+
+# --- Agentic Framework (Baiting module, uses Cohere via litellm) ---
+crewai==1.14.3
+litellm==1.83.0            # LLM router used internally by crewai
+
+# --- Embeddings (imported in main.py, reserved for future use) ---
+sentence-transformers==5.4.1
+torch==2.11.0              # sentence-transformers dependency
+transformers==5.8.0        # sentence-transformers dependency
+tokenizers==0.22.2         # transformers dependency
+
+# --- Graph Analysis (imported in main.py, reserved for future use) ---
+networkx==3.6.1
+
+# --- HTTP / Networking ---
+httpx==0.28.1
+requests==2.33.1

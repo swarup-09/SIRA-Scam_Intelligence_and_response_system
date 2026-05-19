@@ -1,0 +1,27 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="8dp">
+
+    <TextView
+        android:id="@+id/txt_msg_incoming"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_bubble_incoming"
+        android:fontFamily="@font/inter_medium"
+        android:maxWidth="280dp"
+        android:padding="12dp"
+        android:textColor="#E1E1E1"
+        android:textSize="16sp" />
+
+    <TextView
+        android:id="@+id/txt_time_incoming"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:fontFamily="@font/inter_medium"
+        android:textColor="#66C6C4DF"
+        android:textSize="10sp" />
+
+</LinearLayout>

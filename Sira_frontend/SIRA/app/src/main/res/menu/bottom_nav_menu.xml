@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/navigation_sira"
+        android:icon="@drawable/ic_shield_status"
+        android:title="SIRA"
+        app:showAsAction="ifRoom" />
+
+    <item
+        android:id="@+id/navigation_inbox"
+        android:icon="@drawable/ic_inbox"
+        android:title="INBOX"
+        app:showAsAction="ifRoom" />
+
+    <item
+        android:id="@+id/navigation_reports"
+        android:icon="@drawable/ic_reports"
+        android:title="REPORTS"
+        app:showAsAction="ifRoom" />
+
+    <item
+        android:id="@+id/emergency"
+        android:icon="@drawable/rounded_add_comment_24"
+        android:title="Emergency"
+        app:showAsAction="ifRoom" />
+
+</menu>
